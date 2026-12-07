@@ -1,0 +1,1871 @@
+{
+ "benchmarks": {
+  "appends": {
+   "instructions": {
+    "c": {
+     "count": 18927469
+    },
+    "llvm": {
+     "count": 43975952
+    },
+    "orin": {
+     "count": 60400706
+    }
+   },
+   "langs": {
+    "c": {
+     "build_s": 0.046766072000082204,
+     "cpu_median": 0.002796,
+     "output_matched": true,
+     "rss_kb": 4872,
+     "sys_median": 0.0011589999999999999,
+     "user_median": 0.001637,
+     "wall_max": 0.003026635999958671,
+     "wall_median": 0.002910216000032051,
+     "wall_min": 0.002828444999977364
+    },
+    "go": {
+     "build_s": 2.696586594999985,
+     "cpu_median": 0.010589,
+     "output_matched": true,
+     "rss_kb": 8240,
+     "sys_median": 0.006078,
+     "user_median": 0.004859,
+     "wall_max": 0.007708560999958536,
+     "wall_median": 0.00733216599996922,
+     "wall_min": 0.006824524000080601
+    },
+    "java": {
+     "cpu_median": 0.075267,
+     "java_warm_ms": [
+      27,
+      13,
+      9,
+      9,
+      9,
+      9,
+      7,
+      7
+     ],
+     "output_matched": true,
+     "rss_kb": 49400,
+     "sys_median": 0.01671,
+     "user_median": 0.058644999999999996,
+     "wall_max": 0.0574290929999961,
+     "wall_median": 0.0515605499999765,
+     "wall_min": 0.04233534499996949
+    },
+    "llvm": {
+     "build_s": 2.3976931130000594,
+     "cpu_median": 0.003743,
+     "output_matched": true,
+     "rss_kb": 5076,
+     "sys_median": 0.0,
+     "user_median": 0.003738,
+     "wall_max": 0.004015476000063245,
+     "wall_median": 0.003876298000022871,
+     "wall_min": 0.0038642560000425874
+    },
+    "orin": {
+     "build_s": 1.3834828370000878,
+     "cpu_median": 0.0043159999999999995,
+     "output_matched": true,
+     "rss_kb": 4948,
+     "sys_median": 0.0019279999999999998,
+     "user_median": 0.002388,
+     "wall_max": 0.004497425999943516,
+     "wall_median": 0.004449671999964266,
+     "wall_min": 0.004432696999970176
+    },
+    "rust": {
+     "cpu_median": 0.0025299999999999997,
+     "output_matched": true,
+     "rss_kb": 5344,
+     "sys_median": 0.001491,
+     "user_median": 0.0010689999999999999,
+     "wall_max": 0.0028024720000985326,
+     "wall_median": 0.0026426360000186833,
+     "wall_min": 0.002529171999981372
+    }
+   },
+   "orin_stats": {
+    "alloc_array": 5,
+    "alloc_string": 10,
+    "alloc_struct": 4,
+    "alloc_total": 19,
+    "array_grows": 33,
+    "counters": "all",
+    "cow_copies": 0,
+    "cow_inplace": 700000,
+    "file_closes": 0,
+    "file_opens": 0,
+    "frees": 19,
+    "live_objs_at_exit": 0,
+    "peak_live_bytes": 4326016,
+    "peak_live_objs": 14,
+    "releases": 19,
+    "retains": 0,
+    "string_grows": 60,
+    "tasks_spawned": 0,
+    "transfer_copies": 0,
+    "transfer_moves": 0
+   }
+  },
+  "bintrees": {
+   "instructions": {
+    "c": {
+     "count": 11630513594
+    },
+    "llvm": {
+     "count": 4213208703
+    },
+    "orin": {
+     "count": 4217620606
+    }
+   },
+   "langs": {
+    "c": {
+     "build_s": 0.10183738700004596,
+     "cpu_median": 0.673903,
+     "output_matched": true,
+     "rss_kb": 9848,
+     "sys_median": 0.07700499999999999,
+     "user_median": 0.596621,
+     "wall_max": 0.6742334750000509,
+     "wall_median": 0.6740937759999497,
+     "wall_min": 0.6727322540000387
+    },
+    "go": {
+     "build_s": 0.09518765600000734,
+     "cpu_median": 1.9319209999999998,
+     "output_matched": true,
+     "rss_kb": 13516,
+     "sys_median": 0.034214999999999995,
+     "user_median": 1.9001329999999998,
+     "wall_max": 0.8815298370000164,
+     "wall_median": 0.8742819330000202,
+     "wall_min": 0.8719665270000405
+    },
+    "java": {
+     "cpu_median": 0.299158,
+     "java_warm_ms": [
+      224,
+      214,
+      137,
+      275,
+      135,
+      135,
+      216,
+      134
+     ],
+     "output_matched": true,
+     "rss_kb": 303444,
+     "sys_median": 0.09356199999999999,
+     "user_median": 0.203084,
+     "wall_max": 0.26384183699997266,
+     "wall_median": 0.2589960790000987,
+     "wall_min": 0.2572478580000279
+    },
+    "llvm": {
+     "build_s": 1.5444259220000731,
+     "cpu_median": 0.36360899999999996,
+     "output_matched": true,
+     "rss_kb": 18212,
+     "sys_median": 0.003998,
+     "user_median": 0.35898399999999997,
+     "wall_max": 0.3674346490000744,
+     "wall_median": 0.3637671170000658,
+     "wall_min": 0.36198875699994915
+    },
+    "orin": {
+     "build_s": 1.369247974000018,
+     "cpu_median": 0.362626,
+     "output_matched": true,
+     "rss_kb": 18076,
+     "sys_median": 0.005,
+     "user_median": 0.359068,
+     "wall_max": 0.3831944169999133,
+     "wall_median": 0.36286314599999514,
+     "wall_min": 0.3618919129999085
+    },
+    "rust": {
+     "cpu_median": 0.77546,
+     "output_matched": true,
+     "rss_kb": 10324,
+     "sys_median": 0.074935,
+     "user_median": 0.701012,
+     "wall_max": 0.7781522230000064,
+     "wall_median": 0.7756385139999793,
+     "wall_min": 0.772428882999975
+    }
+   },
+   "orin_stats": {
+    "alloc_array": 0,
+    "alloc_string": 6,
+    "alloc_struct": 33405887,
+    "alloc_total": 33405893,
+    "array_grows": 0,
+    "counters": "all",
+    "cow_copies": 0,
+    "cow_inplace": 0,
+    "file_closes": 0,
+    "file_opens": 0,
+    "frees": 33405893,
+    "live_objs_at_exit": 0,
+    "peak_live_bytes": 12582816,
+    "peak_live_objs": 262142,
+    "releases": 33405893,
+    "retains": 0,
+    "string_grows": 4,
+    "tasks_spawned": 0,
+    "transfer_copies": 0,
+    "transfer_moves": 0
+   }
+  },
+  "bytesstr": {
+   "instructions": {
+    "c": {
+     "count": 103926286
+    },
+    "llvm": {
+     "count": 259442245
+    },
+    "orin": {
+     "count": 349647236
+    }
+   },
+   "langs": {
+    "c": {
+     "build_s": 0.039559810000014295,
+     "cpu_median": 0.03044,
+     "output_matched": true,
+     "rss_kb": 11884,
+     "sys_median": 0.004555,
+     "user_median": 0.025893,
+     "wall_max": 0.031179382999994232,
+     "wall_median": 0.03059775700000955,
+     "wall_min": 0.03049210699998639
+    },
+    "go": {
+     "build_s": 0.09560241099995892,
+     "cpu_median": 0.010453,
+     "output_matched": true,
+     "rss_kb": 6448,
+     "sys_median": 0.003061,
+     "user_median": 0.007429,
+     "wall_max": 0.007475630999920213,
+     "wall_median": 0.007376668000006248,
+     "wall_min": 0.00727934099995764
+    },
+    "java": {
+     "cpu_median": 0.08138899999999999,
+     "java_warm_ms": [
+      40,
+      10,
+      27,
+      8,
+      9,
+      8,
+      32,
+      25
+     ],
+     "output_matched": true,
+     "rss_kb": 105712,
+     "sys_median": 0.034781,
+     "user_median": 0.046667,
+     "wall_max": 0.07027446899996903,
+     "wall_median": 0.06639827100002549,
+     "wall_min": 0.059707054000000426
+    },
+    "llvm": {
+     "build_s": 1.536015519999978,
+     "cpu_median": 0.031041,
+     "output_matched": true,
+     "rss_kb": 12144,
+     "sys_median": 0.0036019999999999997,
+     "user_median": 0.027583,
+     "wall_max": 0.031411895000019285,
+     "wall_median": 0.031319844999984525,
+     "wall_min": 0.03113328699998874
+    },
+    "orin": {
+     "build_s": 1.3854208470000913,
+     "cpu_median": 0.033327,
+     "output_matched": true,
+     "rss_kb": 11988,
+     "sys_median": 0.003971,
+     "user_median": 0.029359999999999997,
+     "wall_max": 0.033593524000025354,
+     "wall_median": 0.0335492650000333,
+     "wall_min": 0.03340414700005567
+    },
+    "rust": {
+     "cpu_median": 0.023608999999999998,
+     "output_matched": true,
+     "rss_kb": 5240,
+     "sys_median": 0.019264,
+     "user_median": 0.004345,
+     "wall_max": 0.023791246999962823,
+     "wall_median": 0.02374519699992561,
+     "wall_min": 0.023704516000066178
+    }
+   },
+   "orin_stats": {
+    "alloc_array": 40,
+    "alloc_string": 43,
+    "alloc_struct": 40,
+    "alloc_total": 123,
+    "array_grows": 0,
+    "counters": "all",
+    "cow_copies": 0,
+    "cow_inplace": 0,
+    "file_closes": 0,
+    "file_opens": 0,
+    "frees": 123,
+    "live_objs_at_exit": 0,
+    "peak_live_bytes": 10485930,
+    "peak_live_objs": 4,
+    "releases": 123,
+    "retains": 0,
+    "string_grows": 15,
+    "tasks_spawned": 0,
+    "transfer_copies": 0,
+    "transfer_moves": 0
+   }
+  },
+  "fib": {
+   "instructions": {
+    "c": {
+     "count": 2780168127
+    },
+    "llvm": {
+     "count": 2342472721
+    },
+    "orin": {
+     "count": 3200259903
+    }
+   },
+   "langs": {
+    "c": {
+     "build_s": 0.044894257999999354,
+     "cpu_median": 0.12634800000000002,
+     "output_matched": true,
+     "rss_kb": 1544,
+     "sys_median": 0.000646,
+     "user_median": 0.125781,
+     "wall_max": 0.12738622799997756,
+     "wall_median": 0.12661269600005198,
+     "wall_min": 0.12644847900003242
+    },
+    "go": {
+     "build_s": 0.09282103399993957,
+     "cpu_median": 0.416089,
+     "output_matched": true,
+     "rss_kb": 1712,
+     "sys_median": 0.001001,
+     "user_median": 0.41529299999999997,
+     "wall_max": 0.41557053500002894,
+     "wall_median": 0.41515835899997455,
+     "wall_min": 0.414932422999982
+    },
+    "java": {
+     "cpu_median": 0.35308599999999996,
+     "java_warm_ms": [
+      317,
+      313,
+      309,
+      309,
+      309,
+      309,
+      309,
+      308
+     ],
+     "output_matched": true,
+     "rss_kb": 40036,
+     "sys_median": 0.012667999999999999,
+     "user_median": 0.340032,
+     "wall_max": 0.3421777349999502,
+     "wall_median": 0.3420829670000103,
+     "wall_min": 0.34173165400000016
+    },
+    "llvm": {
+     "build_s": 1.538252818999922,
+     "cpu_median": 0.27874,
+     "output_matched": true,
+     "rss_kb": 1804,
+     "sys_median": 0.0,
+     "user_median": 0.27847,
+     "wall_max": 0.2793065859999615,
+     "wall_median": 0.27893342000004395,
+     "wall_min": 0.2786139090000006
+    },
+    "orin": {
+     "build_s": 1.34815856299997,
+     "cpu_median": 0.24981299999999998,
+     "output_matched": true,
+     "rss_kb": 1624,
+     "sys_median": 0.000641,
+     "user_median": 0.24881699999999998,
+     "wall_max": 0.2543786149999505,
+     "wall_median": 0.2499767870000369,
+     "wall_min": 0.24838649200000873
+    },
+    "rust": {
+     "cpu_median": 0.231484,
+     "output_matched": true,
+     "rss_kb": 2128,
+     "sys_median": 0.000701,
+     "user_median": 0.230783,
+     "wall_max": 0.23182298399990486,
+     "wall_median": 0.23164592999989964,
+     "wall_min": 0.23150003399996422
+    }
+   },
+   "orin_stats": {
+    "alloc_array": 0,
+    "alloc_string": 1,
+    "alloc_struct": 0,
+    "alloc_total": 1,
+    "array_grows": 0,
+    "counters": "all",
+    "cow_copies": 0,
+    "cow_inplace": 0,
+    "file_closes": 0,
+    "file_opens": 0,
+    "frees": 1,
+    "live_objs_at_exit": 0,
+    "peak_live_bytes": 66,
+    "peak_live_objs": 1,
+    "releases": 1,
+    "retains": 0,
+    "string_grows": 0,
+    "tasks_spawned": 0,
+    "transfer_copies": 0,
+    "transfer_moves": 0
+   }
+  },
+  "html": {
+   "instructions": {
+    "c": {
+     "count": 1521579699
+    },
+    "llvm": {
+     "count": 1381614340
+    },
+    "orin": {
+     "count": 1578539815
+    }
+   },
+   "langs": {
+    "c": {
+     "build_s": 0.06790810400002556,
+     "cpu_median": 0.103956,
+     "output_matched": true,
+     "rss_kb": 2184,
+     "sys_median": 0.00163,
+     "user_median": 0.102326,
+     "wall_max": 0.10447695499999554,
+     "wall_median": 0.10410514800003057,
+     "wall_min": 0.10364340099999936
+    },
+    "go": {
+     "build_s": 0.10078926000005595,
+     "cpu_median": 0.25001999999999996,
+     "output_matched": true,
+     "rss_kb": 8232,
+     "sys_median": 0.03023,
+     "user_median": 0.22613999999999998,
+     "wall_max": 0.20274415699998372,
+     "wall_median": 0.19264204500007054,
+     "wall_min": 0.18895558700000947
+    },
+    "llvm": {
+     "build_s": 1.6571578900000077,
+     "cpu_median": 0.09367199999999999,
+     "output_matched": true,
+     "rss_kb": 4196,
+     "sys_median": 0.001704,
+     "user_median": 0.091968,
+     "wall_max": 0.09470023599999422,
+     "wall_median": 0.09382512799993492,
+     "wall_min": 0.09249062399999275
+    },
+    "orin": {
+     "build_s": 1.459345503999998,
+     "cpu_median": 0.11248,
+     "output_matched": true,
+     "rss_kb": 4024,
+     "sys_median": 0.001336,
+     "user_median": 0.110943,
+     "wall_max": 0.1130072769999515,
+     "wall_median": 0.11263368400000218,
+     "wall_min": 0.11191605199996957
+    }
+   },
+   "orin_stats": {
+    "alloc_array": 403,
+    "alloc_string": 919203,
+    "alloc_struct": 800400,
+    "alloc_total": 1720006,
+    "array_grows": 4030,
+    "counters": "all",
+    "cow_copies": 0,
+    "cow_inplace": 806000,
+    "file_closes": 0,
+    "file_opens": 0,
+    "frees": 1720006,
+    "live_objs_at_exit": 0,
+    "peak_live_bytes": 2355099,
+    "peak_live_objs": 8007,
+    "releases": 3322406,
+    "retains": 1602400,
+    "string_grows": 244287,
+    "tasks_spawned": 0,
+    "transfer_copies": 0,
+    "transfer_moves": 0
+   }
+  },
+  "html_hand": {
+   "instructions": {
+    "llvm": {
+     "count": 981755168
+    },
+    "orin": {
+     "count": 1201359421
+    }
+   },
+   "langs": {
+    "llvm": {
+     "build_s": 1.6589666139999508,
+     "cpu_median": 0.070134,
+     "output_matched": true,
+     "rss_kb": 2972,
+     "sys_median": 0.000579,
+     "user_median": 0.06948599999999999,
+     "wall_max": 0.07074853600011011,
+     "wall_median": 0.0702714090000427,
+     "wall_min": 0.07025134499997421
+    },
+    "orin": {
+     "build_s": 1.4688903579999533,
+     "cpu_median": 0.09532999999999998,
+     "output_matched": true,
+     "rss_kb": 2764,
+     "sys_median": 0.000647,
+     "user_median": 0.09486,
+     "wall_max": 0.09631305900006737,
+     "wall_median": 0.09555795799997213,
+     "wall_min": 0.09544458699997449
+    }
+   },
+   "orin_stats": {
+    "alloc_array": 3,
+    "alloc_string": 118803,
+    "alloc_struct": 0,
+    "alloc_total": 118806,
+    "array_grows": 30,
+    "counters": "all",
+    "cow_copies": 0,
+    "cow_inplace": 6000,
+    "file_closes": 0,
+    "file_opens": 0,
+    "frees": 118806,
+    "live_objs_at_exit": 0,
+    "peak_live_bytes": 1094113,
+    "peak_live_objs": 4006,
+    "releases": 1720806,
+    "retains": 1602000,
+    "string_grows": 233487,
+    "tasks_spawned": 0,
+    "transfer_copies": 0,
+    "transfer_moves": 0
+   }
+  },
+  "http_parse": {
+   "instructions": {
+    "llvm": {
+     "count": 1315702566
+    },
+    "orin": {
+     "count": 1466351647
+    }
+   },
+   "langs": {
+    "llvm": {
+     "build_s": 2.419447255000023,
+     "cpu_median": 0.070908,
+     "output_matched": true,
+     "rss_kb": 1972,
+     "sys_median": 0.000606,
+     "user_median": 0.070403,
+     "wall_max": 0.07122907099994791,
+     "wall_median": 0.07109798099997988,
+     "wall_min": 0.07064944299997933
+    },
+    "orin": {
+     "build_s": 2.369934038999986,
+     "cpu_median": 0.086722,
+     "output_matched": true,
+     "rss_kb": 1884,
+     "sys_median": 0.000536,
+     "user_median": 0.086186,
+     "wall_max": 0.08728411399999914,
+     "wall_median": 0.08688088500002777,
+     "wall_min": 0.08682496099993386
+    }
+   },
+   "orin_stats": {
+    "alloc_array": 145118,
+    "alloc_string": 983627,
+    "alloc_struct": 896984,
+    "alloc_total": 2025729,
+    "array_grows": 328405,
+    "counters": "all",
+    "cow_copies": 0,
+    "cow_inplace": 18270119,
+    "file_closes": 0,
+    "file_opens": 0,
+    "frees": 2025729,
+    "live_objs_at_exit": 0,
+    "peak_live_bytes": 56244,
+    "peak_live_objs": 550,
+    "releases": 4519017,
+    "retains": 2493288,
+    "string_grows": 53909,
+    "tasks_spawned": 0,
+    "transfer_copies": 0,
+    "transfer_moves": 0
+   }
+  },
+  "mapfreq": {
+   "instructions": {
+    "c": {
+     "count": 681408401
+    },
+    "llvm": {
+     "count": 996589637
+    },
+    "orin": {
+     "count": 1013671970
+    }
+   },
+   "langs": {
+    "c": {
+     "build_s": 0.03806112999996003,
+     "cpu_median": 0.05443,
+     "output_matched": true,
+     "rss_kb": 5128,
+     "sys_median": 0.0,
+     "user_median": 0.05443,
+     "wall_max": 0.05695199399997364,
+     "wall_median": 0.05459909399996832,
+     "wall_min": 0.05336939300002541
+    },
+    "go": {
+     "build_s": 0.09457105800004229,
+     "cpu_median": 0.100405,
+     "output_matched": true,
+     "rss_kb": 7472,
+     "sys_median": 0.0015949999999999998,
+     "user_median": 0.099864,
+     "wall_max": 0.08583496100004595,
+     "wall_median": 0.08402360599995973,
+     "wall_min": 0.08271731199999977
+    },
+    "llvm": {
+     "build_s": 1.6313918440000634,
+     "cpu_median": 0.115063,
+     "output_matched": true,
+     "rss_kb": 11716,
+     "sys_median": 0.0039829999999999996,
+     "user_median": 0.111672,
+     "wall_max": 0.11797161899994535,
+     "wall_median": 0.11520847500003129,
+     "wall_min": 0.1146396870000217
+    },
+    "orin": {
+     "build_s": 1.4569719550000855,
+     "cpu_median": 0.11648,
+     "output_matched": true,
+     "rss_kb": 11456,
+     "sys_median": 0.002621,
+     "user_median": 0.113837,
+     "wall_max": 0.11691245199995137,
+     "wall_median": 0.11671773799992025,
+     "wall_min": 0.11607843299998422
+    }
+   },
+   "orin_stats": {
+    "alloc_array": 13,
+    "alloc_string": 1000003,
+    "alloc_struct": 50001,
+    "alloc_total": 1050017,
+    "array_grows": 132,
+    "counters": "all",
+    "cow_copies": 0,
+    "cow_inplace": 2396612,
+    "file_closes": 0,
+    "file_opens": 0,
+    "frees": 1050017,
+    "live_objs_at_exit": 0,
+    "peak_live_bytes": 8024830,
+    "peak_live_objs": 100006,
+    "releases": 1100017,
+    "retains": 50000,
+    "string_grows": 0,
+    "tasks_spawned": 0,
+    "transfer_copies": 0,
+    "transfer_moves": 0
+   }
+  },
+  "mutres": {
+   "instructions": {
+    "c": {
+     "count": 267648940
+    },
+    "llvm": {
+     "count": 1420196696
+    },
+    "orin": {
+     "count": 2280222437
+    }
+   },
+   "langs": {
+    "c": {
+     "build_s": 0.034721108999974604,
+     "cpu_median": 0.025446,
+     "output_matched": true,
+     "rss_kb": 1544,
+     "sys_median": 0.0,
+     "user_median": 0.025339999999999998,
+     "wall_max": 0.026001987000086046,
+     "wall_median": 0.025569356000005428,
+     "wall_min": 0.024730342999987442
+    },
+    "go": {
+     "build_s": 0.09632781599998452,
+     "cpu_median": 0.059359999999999996,
+     "output_matched": true,
+     "rss_kb": 1712,
+     "sys_median": 0.000997,
+     "user_median": 0.058431,
+     "wall_max": 0.05910818500001369,
+     "wall_median": 0.05901078499994128,
+     "wall_min": 0.058872765999922194
+    },
+    "java": {
+     "cpu_median": 0.078113,
+     "java_warm_ms": [
+      34,
+      29,
+      27,
+      13,
+      12,
+      12,
+      12,
+      12
+     ],
+     "output_matched": true,
+     "rss_kb": 40140,
+     "sys_median": 0.010308,
+     "user_median": 0.067675,
+     "wall_max": 0.057244595000042864,
+     "wall_median": 0.05504618399993433,
+     "wall_min": 0.05352194099998542
+    },
+    "llvm": {
+     "build_s": 1.5818238240000255,
+     "cpu_median": 0.065957,
+     "output_matched": true,
+     "rss_kb": 1772,
+     "sys_median": 0.0,
+     "user_median": 0.065811,
+     "wall_max": 0.06648529899996447,
+     "wall_median": 0.06621973599999365,
+     "wall_min": 0.06598873699999785
+    },
+    "orin": {
+     "build_s": 1.411095692999993,
+     "cpu_median": 0.10074899999999999,
+     "output_matched": true,
+     "rss_kb": 1624,
+     "sys_median": 0.000581,
+     "user_median": 0.100105,
+     "wall_max": 0.10651729000005616,
+     "wall_median": 0.10088884200001758,
+     "wall_min": 0.10071673699997064
+    },
+    "rust": {
+     "cpu_median": 0.023556,
+     "output_matched": true,
+     "rss_kb": 2132,
+     "sys_median": 0.000584,
+     "user_median": 0.022947,
+     "wall_max": 0.02502101200002471,
+     "wall_median": 0.023786244000007173,
+     "wall_min": 0.023645491000024776
+    }
+   },
+   "orin_stats": {
+    "alloc_array": 1,
+    "alloc_string": 4,
+    "alloc_struct": 3,
+    "alloc_total": 8,
+    "array_grows": 0,
+    "counters": "all",
+    "cow_copies": 0,
+    "cow_inplace": 40000000,
+    "file_closes": 0,
+    "file_opens": 0,
+    "frees": 8,
+    "live_objs_at_exit": 0,
+    "peak_live_bytes": 392,
+    "peak_live_objs": 5,
+    "releases": 10,
+    "retains": 2,
+    "string_grows": 0,
+    "tasks_spawned": 0,
+    "transfer_copies": 0,
+    "transfer_moves": 0
+   }
+  },
+  "nbody": {
+   "instructions": {
+    "c": {
+     "count": 386175958
+    },
+    "llvm": {
+     "count": 768199258
+    },
+    "orin": {
+     "count": 655257803
+    }
+   },
+   "langs": {
+    "c": {
+     "build_s": 0.06253356399997756,
+     "cpu_median": 0.047238999999999996,
+     "output_matched": true,
+     "rss_kb": 1956,
+     "sys_median": 0.00030199999999999997,
+     "user_median": 0.046937,
+     "wall_max": 0.047535033000031035,
+     "wall_median": 0.047399039999959314,
+     "wall_min": 0.04725991499992688
+    },
+    "go": {
+     "build_s": 0.09381914400000824,
+     "cpu_median": 0.068618,
+     "output_matched": true,
+     "rss_kb": 1680,
+     "sys_median": 0.0006129999999999999,
+     "user_median": 0.068005,
+     "wall_max": 0.0685467719999906,
+     "wall_median": 0.0683214970000563,
+     "wall_min": 0.06821413199998005
+    },
+    "llvm": {
+     "build_s": 1.572575569000037,
+     "cpu_median": 0.046098,
+     "output_matched": true,
+     "rss_kb": 1948,
+     "sys_median": 0.000619,
+     "user_median": 0.045479,
+     "wall_max": 0.04655502599996453,
+     "wall_median": 0.04631057400001737,
+     "wall_min": 0.04592847300000358
+    },
+    "orin": {
+     "build_s": 1.440564835000032,
+     "cpu_median": 0.042113,
+     "output_matched": true,
+     "rss_kb": 1948,
+     "sys_median": 0.000676,
+     "user_median": 0.041448,
+     "wall_max": 0.04232621100004508,
+     "wall_median": 0.04225730600001043,
+     "wall_min": 0.04221044999997048
+    }
+   },
+   "orin_stats": {
+    "alloc_array": 7,
+    "alloc_string": 2,
+    "alloc_struct": 0,
+    "alloc_total": 9,
+    "array_grows": 0,
+    "counters": "all",
+    "cow_copies": 0,
+    "cow_inplace": 0,
+    "file_closes": 0,
+    "file_opens": 0,
+    "frees": 9,
+    "live_objs_at_exit": 0,
+    "peak_live_bytes": 685,
+    "peak_live_objs": 8,
+    "releases": 9,
+    "retains": 0,
+    "string_grows": 0,
+    "tasks_spawned": 0,
+    "transfer_copies": 0,
+    "transfer_moves": 0
+   }
+  },
+  "pqueue": {
+   "instructions": {
+    "c": {
+     "count": 359470895
+    },
+    "llvm": {
+     "count": 1321812625
+    },
+    "orin": {
+     "count": 1345424471
+    }
+   },
+   "langs": {
+    "c": {
+     "build_s": 0.04675071500003014,
+     "cpu_median": 0.062973,
+     "output_matched": true,
+     "rss_kb": 4872,
+     "sys_median": 0.000592,
+     "user_median": 0.062328999999999996,
+     "wall_max": 0.06402492500001244,
+     "wall_median": 0.06312040600005275,
+     "wall_min": 0.06303332000004502
+    },
+    "go": {
+     "build_s": 0.14557823600000575,
+     "cpu_median": 0.15032700000000002,
+     "output_matched": true,
+     "rss_kb": 15352,
+     "sys_median": 0.00902,
+     "user_median": 0.14174,
+     "wall_max": 0.14600755399999343,
+     "wall_median": 0.14417739399993934,
+     "wall_min": 0.14326265399995464
+    },
+    "java": {
+     "cpu_median": 0.250864,
+     "java_warm_ms": [
+      172,
+      152,
+      141,
+      137,
+      134,
+      129,
+      134,
+      134
+     ],
+     "output_matched": true,
+     "rss_kb": 63936,
+     "sys_median": 0.018271,
+     "user_median": 0.231795,
+     "wall_max": 0.20157318199994734,
+     "wall_median": 0.1958680390000609,
+     "wall_min": 0.19291655799997898
+    },
+    "llvm": {
+     "build_s": 1.604211720999956,
+     "cpu_median": 0.093641,
+     "output_matched": true,
+     "rss_kb": 6588,
+     "sys_median": 0.0015899999999999998,
+     "user_median": 0.092078,
+     "wall_max": 0.0945396739999751,
+     "wall_median": 0.09378972000001795,
+     "wall_min": 0.09252623699990181
+    },
+    "orin": {
+     "build_s": 1.457896742999992,
+     "cpu_median": 0.12048199999999999,
+     "output_matched": true,
+     "rss_kb": 6416,
+     "sys_median": 0.0010019999999999999,
+     "user_median": 0.11895499999999999,
+     "wall_max": 0.12083714900006726,
+     "wall_median": 0.12067058699994959,
+     "wall_min": 0.11986557400007314
+    },
+    "rust": {
+     "cpu_median": 0.071688,
+     "output_matched": true,
+     "rss_kb": 5308,
+     "sys_median": 0.000998,
+     "user_median": 0.070463,
+     "wall_max": 0.0721525849999125,
+     "wall_median": 0.07193257899996297,
+     "wall_min": 0.07095640899990485
+    }
+   },
+   "orin_stats": {
+    "alloc_array": 3,
+    "alloc_string": 3,
+    "alloc_struct": 1,
+    "alloc_total": 7,
+    "array_grows": 51,
+    "counters": "all",
+    "cow_copies": 0,
+    "cow_inplace": 28198026,
+    "file_closes": 0,
+    "file_opens": 0,
+    "frees": 7,
+    "live_objs_at_exit": 0,
+    "peak_live_bytes": 6291736,
+    "peak_live_objs": 5,
+    "releases": 7,
+    "retains": 0,
+    "string_grows": 1,
+    "tasks_spawned": 0,
+    "transfer_copies": 0,
+    "transfer_moves": 0
+   }
+  },
+  "qsort_func": {
+   "instructions": {
+    "c": {
+     "count": 1064640687
+    },
+    "llvm": {
+     "count": 1278327887
+    },
+    "orin": {
+     "count": 1321582548
+    }
+   },
+   "langs": {
+    "c": {
+     "build_s": 0.05317827400006081,
+     "cpu_median": 0.15093299999999998,
+     "output_matched": true,
+     "rss_kb": 22512,
+     "sys_median": 0.010022,
+     "user_median": 0.14091099999999998,
+     "wall_max": 0.15130911899996136,
+     "wall_median": 0.15112876199998482,
+     "wall_min": 0.1505762939999613
+    },
+    "go": {
+     "build_s": 0.0917479720000074,
+     "cpu_median": 0.37381,
+     "output_matched": true,
+     "rss_kb": 37072,
+     "sys_median": 0.052808999999999995,
+     "user_median": 0.319499,
+     "wall_max": 0.3162151530000301,
+     "wall_median": 0.3130299610000975,
+     "wall_min": 0.3103510380000216
+    },
+    "llvm": {
+     "build_s": 1.5402846989999261,
+     "cpu_median": 0.173018,
+     "output_matched": true,
+     "rss_kb": 37400,
+     "sys_median": 0.013986,
+     "user_median": 0.15848399999999999,
+     "wall_max": 0.17405402800000047,
+     "wall_median": 0.17317026799992163,
+     "wall_min": 0.1726829250000037
+    },
+    "orin": {
+     "build_s": 1.3835647539999627,
+     "cpu_median": 0.17196399999999998,
+     "output_matched": true,
+     "rss_kb": 37224,
+     "sys_median": 0.013949,
+     "user_median": 0.158015,
+     "wall_max": 0.17243222700005845,
+     "wall_median": 0.17217672799995398,
+     "wall_min": 0.17178212099997836
+    }
+   },
+   "orin_stats": {
+    "alloc_array": 1911125,
+    "alloc_string": 2,
+    "alloc_struct": 0,
+    "alloc_total": 1911127,
+    "array_grows": 2099446,
+    "counters": "all",
+    "cow_copies": 0,
+    "cow_inplace": 25099007,
+    "file_closes": 0,
+    "file_opens": 0,
+    "frees": 1911127,
+    "live_objs_at_exit": 0,
+    "peak_live_bytes": 28520120,
+    "peak_live_objs": 93,
+    "releases": 1911128,
+    "retains": 1,
+    "string_grows": 0,
+    "tasks_spawned": 0,
+    "transfer_copies": 0,
+    "transfer_moves": 0
+   }
+  },
+  "qsort_inplace": {
+   "instructions": {
+    "c": {
+     "count": 275674852
+    },
+    "llvm": {
+     "count": 521084164
+    },
+    "orin": {
+     "count": 609054378
+    }
+   },
+   "langs": {
+    "c": {
+     "build_s": 0.04616265300001032,
+     "cpu_median": 0.07389699999999999,
+     "output_matched": true,
+     "rss_kb": 17160,
+     "sys_median": 0.004001,
+     "user_median": 0.069558,
+     "wall_max": 0.07520869799998309,
+     "wall_median": 0.074161762000017,
+     "wall_min": 0.07369901499998832
+    },
+    "go": {
+     "build_s": 0.09186658900000566,
+     "cpu_median": 0.104635,
+     "output_matched": true,
+     "rss_kb": 25008,
+     "sys_median": 0.012877,
+     "user_median": 0.092212,
+     "wall_max": 0.09105495899996185,
+     "wall_median": 0.0905826899999056,
+     "wall_min": 0.09025457500001721
+    },
+    "llvm": {
+     "build_s": 1.560150937000003,
+     "cpu_median": 0.094037,
+     "output_matched": true,
+     "rss_kb": 17560,
+     "sys_median": 0.0056619999999999995,
+     "user_median": 0.088215,
+     "wall_max": 0.09469033499999568,
+     "wall_median": 0.09434279999993578,
+     "wall_min": 0.09398041500003274
+    },
+    "orin": {
+     "build_s": 1.3887512679999645,
+     "cpu_median": 0.09673899999999999,
+     "output_matched": true,
+     "rss_kb": 17304,
+     "sys_median": 0.004006,
+     "user_median": 0.092733,
+     "wall_max": 0.09875075200000083,
+     "wall_median": 0.09695349100002204,
+     "wall_min": 0.09674528799996551
+    }
+   },
+   "orin_stats": {
+    "alloc_array": 3,
+    "alloc_string": 2,
+    "alloc_struct": 0,
+    "alloc_total": 5,
+    "array_grows": 24,
+    "counters": "all",
+    "cow_copies": 1,
+    "cow_inplace": 16162616,
+    "file_closes": 0,
+    "file_opens": 0,
+    "frees": 5,
+    "live_objs_at_exit": 0,
+    "peak_live_bytes": 16389264,
+    "peak_live_objs": 3,
+    "releases": 6,
+    "retains": 1,
+    "string_grows": 0,
+    "tasks_spawned": 0,
+    "transfer_copies": 0,
+    "transfer_moves": 0
+   }
+  },
+  "sieve": {
+   "instructions": {
+    "c": {
+     "count": 161705138
+    },
+    "llvm": {
+     "count": 451732639
+    },
+    "orin": {
+     "count": 423203412
+    }
+   },
+   "langs": {
+    "c": {
+     "build_s": 0.03596086200002446,
+     "cpu_median": 0.09059400000000001,
+     "output_matched": true,
+     "rss_kb": 79600,
+     "sys_median": 0.01986,
+     "user_median": 0.06923699999999999,
+     "wall_max": 0.09179612099990209,
+     "wall_median": 0.09075694000000567,
+     "wall_min": 0.08485083799996573
+    },
+    "go": {
+     "build_s": 0.09354558200004703,
+     "cpu_median": 0.3595,
+     "output_matched": true,
+     "rss_kb": 190348,
+     "sys_median": 0.093526,
+     "user_median": 0.265393,
+     "wall_max": 0.2546778700000232,
+     "wall_median": 0.21498086099995817,
+     "wall_min": 0.21283457099991665
+    },
+    "java": {
+     "cpu_median": 0.15115599999999998,
+     "java_warm_ms": [
+      100,
+      96,
+      92,
+      92,
+      92,
+      92,
+      92,
+      92
+     ],
+     "output_matched": true,
+     "rss_kb": 119040,
+     "sys_median": 0.036048,
+     "user_median": 0.115065,
+     "wall_max": 0.1410011460000078,
+     "wall_median": 0.13157500199997685,
+     "wall_min": 0.12675443699993139
+    },
+    "llvm": {
+     "build_s": 1.5256621109999742,
+     "cpu_median": 0.08598999999999998,
+     "output_matched": true,
+     "rss_kb": 80104,
+     "sys_median": 0.017849999999999998,
+     "user_median": 0.06745899999999999,
+     "wall_max": 0.08735432399998899,
+     "wall_median": 0.0863196870000138,
+     "wall_min": 0.08513056499998584
+    },
+    "orin": {
+     "build_s": 1.3468546240000023,
+     "cpu_median": 0.09752899999999999,
+     "output_matched": true,
+     "rss_kb": 79832,
+     "sys_median": 0.022864,
+     "user_median": 0.07282799999999999,
+     "wall_max": 0.09881672099993466,
+     "wall_median": 0.09771811400003116,
+     "wall_min": 0.0892199500000288
+    },
+    "rust": {
+     "cpu_median": 0.081882,
+     "output_matched": true,
+     "rss_kb": 80280,
+     "sys_median": 0.020089,
+     "user_median": 0.061909,
+     "wall_max": 0.0823399949999839,
+     "wall_median": 0.08207048199994915,
+     "wall_min": 0.0818351690001009
+    }
+   },
+   "orin_stats": {
+    "alloc_array": 1,
+    "alloc_string": 1,
+    "alloc_struct": 0,
+    "alloc_total": 2,
+    "array_grows": 23,
+    "counters": "all",
+    "cow_copies": 0,
+    "cow_inplace": 10000002,
+    "file_closes": 0,
+    "file_opens": 0,
+    "frees": 2,
+    "live_objs_at_exit": 0,
+    "peak_live_bytes": 134217776,
+    "peak_live_objs": 1,
+    "releases": 2,
+    "retains": 0,
+    "string_grows": 0,
+    "tasks_spawned": 0,
+    "transfer_copies": 0,
+    "transfer_moves": 0
+   }
+  },
+  "sortedmap": {
+   "instructions": {
+    "llvm": {
+     "count": 1338880722
+    },
+    "orin": {
+     "count": 1332999810
+    }
+   },
+   "langs": {
+    "llvm": {
+     "build_s": 1.8999486120000029,
+     "cpu_median": 0.20793899999999998,
+     "output_matched": true,
+     "rss_kb": 11764,
+     "sys_median": 0.003606,
+     "user_median": 0.204541,
+     "wall_max": 0.20865233100005298,
+     "wall_median": 0.20818552700006876,
+     "wall_min": 0.20764992600004462
+    },
+    "orin": {
+     "build_s": 1.8179952790000016,
+     "cpu_median": 0.20272199999999999,
+     "output_matched": true,
+     "rss_kb": 11508,
+     "sys_median": 0.002999,
+     "user_median": 0.20023,
+     "wall_max": 0.20508359799998743,
+     "wall_median": 0.2029523200000085,
+     "wall_min": 0.20247050699992997
+    }
+   },
+   "orin_stats": {
+    "alloc_array": 69437,
+    "alloc_string": 5,
+    "alloc_struct": 17158,
+    "alloc_total": 86600,
+    "array_grows": 59539,
+    "counters": "all",
+    "cow_copies": 0,
+    "cow_inplace": 45460121,
+    "file_closes": 0,
+    "file_opens": 0,
+    "frees": 86600,
+    "live_objs_at_exit": 0,
+    "peak_live_bytes": 6177992,
+    "peak_live_objs": 34323,
+    "releases": 112325,
+    "retains": 25725,
+    "string_grows": 3,
+    "tasks_spawned": 0,
+    "transfer_copies": 0,
+    "transfer_moves": 0
+   }
+  },
+  "streams": {
+   "instructions": {
+    "llvm": {
+     "count": 1173803263
+    },
+    "orin": {
+     "count": 1207160770
+    }
+   },
+   "langs": {
+    "llvm": {
+     "build_s": 1.5202895400000216,
+     "cpu_median": 0.069926,
+     "output_matched": true,
+     "rss_kb": 41028,
+     "sys_median": 0.017657,
+     "user_median": 0.052087999999999995,
+     "wall_max": 0.07058703200004857,
+     "wall_median": 0.07019467100008114,
+     "wall_min": 0.06988153100007821
+    },
+    "orin": {
+     "build_s": 1.355946370999959,
+     "cpu_median": 0.074858,
+     "output_matched": true,
+     "rss_kb": 40872,
+     "sys_median": 0.018473,
+     "user_median": 0.056776,
+     "wall_max": 0.08452001699993161,
+     "wall_median": 0.07502209799997672,
+     "wall_min": 0.0718610940000417
+    }
+   },
+   "orin_stats": {
+    "alloc_array": 3,
+    "alloc_string": 2,
+    "alloc_struct": 1,
+    "alloc_total": 6,
+    "array_grows": 44,
+    "counters": "all",
+    "cow_copies": 0,
+    "cow_inplace": 10000000,
+    "file_closes": 0,
+    "file_opens": 0,
+    "frees": 6,
+    "live_objs_at_exit": 0,
+    "peak_live_bytes": 67109059,
+    "peak_live_objs": 4,
+    "releases": 6,
+    "retains": 0,
+    "string_grows": 2,
+    "tasks_spawned": 0,
+    "transfer_copies": 0,
+    "transfer_moves": 0
+   }
+  },
+  "strings": {
+   "instructions": {
+    "c": {
+     "count": 734241608
+    },
+    "llvm": {
+     "count": 578559536
+    },
+    "orin": {
+     "count": 653262597
+    }
+   },
+   "langs": {
+    "c": {
+     "build_s": 0.051805800000011004,
+     "cpu_median": 0.045676999999999995,
+     "output_matched": true,
+     "rss_kb": 35592,
+     "sys_median": 0.005619,
+     "user_median": 0.040057999999999996,
+     "wall_max": 0.046403532999988784,
+     "wall_median": 0.04581148199997642,
+     "wall_min": 0.045106926000016756
+    },
+    "go": {
+     "build_s": 0.09244887900001686,
+     "cpu_median": 0.059634999999999994,
+     "output_matched": true,
+     "rss_kb": 23868,
+     "sys_median": 0.013913,
+     "user_median": 0.045989999999999996,
+     "wall_max": 0.04687026099998093,
+     "wall_median": 0.046290638999948897,
+     "wall_min": 0.04347827899994172
+    },
+    "java": {
+     "cpu_median": 0.356336,
+     "java_warm_ms": [
+      135,
+      75,
+      78,
+      31,
+      31,
+      39,
+      81,
+      33
+     ],
+     "output_matched": true,
+     "rss_kb": 142292,
+     "sys_median": 0.060231999999999994,
+     "user_median": 0.29906,
+     "wall_max": 0.18019612700004473,
+     "wall_median": 0.16726069900005314,
+     "wall_min": 0.16633630800004084
+    },
+    "llvm": {
+     "build_s": 1.5517210309999427,
+     "cpu_median": 0.040433,
+     "output_matched": true,
+     "rss_kb": 47596,
+     "sys_median": 0.010955,
+     "user_median": 0.029403,
+     "wall_max": 0.040753628999937064,
+     "wall_median": 0.04065133999995396,
+     "wall_min": 0.04037195500006874
+    },
+    "orin": {
+     "build_s": 1.3931437689999484,
+     "cpu_median": 0.044199,
+     "output_matched": true,
+     "rss_kb": 47448,
+     "sys_median": 0.011892999999999999,
+     "user_median": 0.032244999999999996,
+     "wall_max": 0.0445615280000311,
+     "wall_median": 0.044357851999961895,
+     "wall_min": 0.04425504699997873
+    },
+    "rust": {
+     "cpu_median": 0.019652,
+     "output_matched": true,
+     "rss_kb": 20548,
+     "sys_median": 0.003018,
+     "user_median": 0.016465999999999998,
+     "wall_max": 0.01986675299997387,
+     "wall_median": 0.01977345399996011,
+     "wall_min": 0.019578667000018868
+    }
+   },
+   "orin_stats": {
+    "alloc_array": 1,
+    "alloc_string": 1000007,
+    "alloc_struct": 0,
+    "alloc_total": 1000008,
+    "array_grows": 18,
+    "counters": "all",
+    "cow_copies": 0,
+    "cow_inplace": 500001,
+    "file_closes": 0,
+    "file_opens": 0,
+    "frees": 1000008,
+    "live_objs_at_exit": 0,
+    "peak_live_bytes": 40787758,
+    "peak_live_objs": 500005,
+    "releases": 1000008,
+    "retains": 0,
+    "string_grows": 39,
+    "tasks_spawned": 0,
+    "transfer_copies": 0,
+    "transfer_moves": 0
+   }
+  },
+  "tasks": {
+   "instructions": {
+    "llvm": {
+     "skipped": "multi-threaded (20,000 tasks, channels): valgrind serialises threads, so the count would include scheduler waits"
+    },
+    "orin": {
+     "skipped": "multi-threaded (20,000 tasks, channels): valgrind serialises threads, so the count would include scheduler waits"
+    }
+   },
+   "langs": {
+    "llvm": {
+     "build_s": 1.8289719440000454,
+     "cpu_median": 2.919074,
+     "output_matched": true,
+     "rss_kb": 14728,
+     "sys_median": 1.7342529999999998,
+     "user_median": 1.185374,
+     "wall_max": 2.115681054999982,
+     "wall_median": 2.067894684999942,
+     "wall_min": 2.035677911999983
+    },
+    "orin": {
+     "build_s": 1.9895837269999674,
+     "cpu_median": 3.020069,
+     "output_matched": true,
+     "rss_kb": 14364,
+     "sys_median": 1.7896130000000001,
+     "user_median": 1.215137,
+     "wall_max": 2.2371983369999953,
+     "wall_median": 2.1782309190000433,
+     "wall_min": 2.0290547680000373
+    }
+   },
+   "orin_stats": {
+    "alloc_array": 204,
+    "alloc_string": 3,
+    "alloc_struct": 2680665,
+    "alloc_total": 2680872,
+    "array_grows": 1200,
+    "counters": "all",
+    "cow_copies": 0,
+    "cow_inplace": 80208,
+    "file_closes": 0,
+    "file_opens": 0,
+    "frees": 2680872,
+    "live_objs_at_exit": 0,
+    "peak_live_bytes": 40000040,
+    "peak_live_objs": 1000001,
+    "releases": 3921085,
+    "retains": 1240213,
+    "string_grows": 0,
+    "tasks_spawned": 20002,
+    "transfer_copies": 20002,
+    "transfer_moves": 0
+   }
+  },
+  "url": {
+   "instructions": {
+    "llvm": {
+     "count": 4071298924
+    },
+    "orin": {
+     "count": 4188201812
+    }
+   },
+   "langs": {
+    "llvm": {
+     "build_s": 1.6689950869999848,
+     "cpu_median": 0.226798,
+     "output_matched": true,
+     "rss_kb": 6848,
+     "sys_median": 0.01567,
+     "user_median": 0.21032499999999998,
+     "wall_max": 0.22859775300003093,
+     "wall_median": 0.2270596219999561,
+     "wall_min": 0.22642944400001852
+    },
+    "orin": {
+     "build_s": 1.5777051439999923,
+     "cpu_median": 0.231102,
+     "output_matched": true,
+     "rss_kb": 6652,
+     "sys_median": 0.013637,
+     "user_median": 0.217571,
+     "wall_max": 0.23312440299991977,
+     "wall_median": 0.23132801700000982,
+     "wall_min": 0.22984451799993622
+    }
+   },
+   "orin_stats": {
+    "alloc_array": 2692,
+    "alloc_string": 2310,
+    "alloc_struct": 5958,
+    "alloc_total": 10960,
+    "array_grows": 17895,
+    "counters": "all",
+    "cow_copies": 0,
+    "cow_inplace": 148809408,
+    "file_closes": 0,
+    "file_opens": 0,
+    "frees": 10960,
+    "live_objs_at_exit": 0,
+    "peak_live_bytes": 6079254,
+    "peak_live_objs": 17,
+    "releases": 14419,
+    "retains": 3459,
+    "string_grows": 195,
+    "tasks_spawned": 0,
+    "transfer_copies": 0,
+    "transfer_moves": 0
+   }
+  },
+  "wordfreq": {
+   "instructions": {
+    "c": {
+     "count": 860509227
+    },
+    "llvm": {
+     "count": 707702469
+    },
+    "orin": {
+     "count": 758664493
+    }
+   },
+   "langs": {
+    "c": {
+     "build_s": 0.04546842599995671,
+     "cpu_median": 0.07510099999999999,
+     "output_matched": true,
+     "rss_kb": 1928,
+     "sys_median": 0.000993,
+     "user_median": 0.074108,
+     "wall_max": 0.07613023200008229,
+     "wall_median": 0.07534434000001511,
+     "wall_min": 0.07527681500005201
+    },
+    "go": {
+     "build_s": 0.09262792600009107,
+     "cpu_median": 0.08918199999999998,
+     "output_matched": true,
+     "rss_kb": 6832,
+     "sys_median": 0.002013,
+     "user_median": 0.087182,
+     "wall_max": 0.08811918900005367,
+     "wall_median": 0.08747067899992089,
+     "wall_min": 0.08727695999994012
+    },
+    "llvm": {
+     "build_s": 1.5449770070000568,
+     "cpu_median": 0.086433,
+     "output_matched": true,
+     "rss_kb": 2596,
+     "sys_median": 0.0009939999999999999,
+     "user_median": 0.085147,
+     "wall_max": 0.08681220699997994,
+     "wall_median": 0.08665564600005382,
+     "wall_min": 0.0863578560000633
+    },
+    "orin": {
+     "build_s": 1.3852681949999806,
+     "cpu_median": 0.08616499999999999,
+     "output_matched": true,
+     "rss_kb": 2392,
+     "sys_median": 0.0009939999999999999,
+     "user_median": 0.085242,
+     "wall_max": 0.08653665299993918,
+     "wall_median": 0.08643313599998237,
+     "wall_min": 0.08612722599991685
+    }
+   },
+   "orin_stats": {
+    "alloc_array": 1025,
+    "alloc_string": 1000003,
+    "alloc_struct": 5000,
+    "alloc_total": 1006028,
+    "array_grows": 1351,
+    "counters": "all",
+    "cow_copies": 0,
+    "cow_inplace": 2996024,
+    "file_closes": 0,
+    "file_opens": 0,
+    "frees": 1006028,
+    "live_objs_at_exit": 0,
+    "peak_live_bytes": 595575,
+    "peak_live_objs": 11026,
+    "releases": 1011029,
+    "retains": 5001,
+    "string_grows": 0,
+    "tasks_spawned": 0,
+    "transfer_copies": 0,
+    "transfer_moves": 0
+   }
+  }
+ },
+ "commit": "148472c2cdb025d701598706b95f6b90f7f7fa44",
+ "date": "2026-12-07T14:45:01Z",
+ "dirty": false,
+ "machine": {
+  "cores": 4,
+  "cpu": "Intel(R) Xeon(R) 6975P-C",
+  "mem": "15.3 GiB",
+  "os": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.43",
+  "runner": "GitHub Actions 1000005727"
+ },
+ "mismatches": [],
+ "only": [],
+ "parallel": {
+  "parallel_collatz": {
+   "instructions": {
+    "orin": {
+     "skipped": "multi-threaded (parallel benchmark); valgrind serialises threads"
+    }
+   },
+   "threads": {
+    "1": {
+     "cpu_median": 0.531612,
+     "cpu_ratio": 1.0,
+     "efficiency": 1.0,
+     "output_matched": true,
+     "rss_kb": 32996,
+     "speedup": 1.0,
+     "sys_median": 0.009999,
+     "user_median": 0.520644,
+     "wall_max": 0.5327463739999985,
+     "wall_median": 0.5318753819999529,
+     "wall_min": 0.5307828420000078
+    },
+    "2": {
+     "cpu_median": 0.5536289999999999,
+     "cpu_ratio": 1.0414155436671857,
+     "efficiency": 0.8833700956753202,
+     "output_matched": true,
+     "rss_kb": 64976,
+     "speedup": 1.7667401913506404,
+     "sys_median": 0.029960999999999998,
+     "user_median": 0.523247,
+     "wall_max": 0.3017959820001579,
+     "wall_median": 0.3010490080000636,
+     "wall_min": 0.30076447400006145
+    },
+    "4": {
+     "cpu_median": 0.747742,
+     "cpu_ratio": 1.4065559091969333,
+     "efficiency": 0.6239950264486072,
+     "output_matched": true,
+     "rss_kb": 60892,
+     "speedup": 2.4959801057944286,
+     "sys_median": 0.029848999999999997,
+     "user_median": 0.718954,
+     "wall_max": 0.21341359600000942,
+     "wall_median": 0.21309279699994477,
+     "wall_min": 0.2125402059998578
+    }
+   }
+  },
+  "streams_parallel": {
+   "instructions": {
+    "orin": {
+     "skipped": "multi-threaded (parallel benchmark); valgrind serialises threads"
+    }
+   },
+   "threads": {
+    "1": {
+     "cpu_median": 0.507103,
+     "cpu_ratio": 1.0,
+     "efficiency": 1.0,
+     "output_matched": true,
+     "rss_kb": 32932,
+     "speedup": 1.0,
+     "sys_median": 0.011026,
+     "user_median": 0.49538499999999996,
+     "wall_max": 0.507693295000081,
+     "wall_median": 0.5073448030000236,
+     "wall_min": 0.506727311000077
+    },
+    "2": {
+     "cpu_median": 0.507481,
+     "cpu_ratio": 1.0007454106956575,
+     "efficiency": 0.9648104678075163,
+     "output_matched": true,
+     "rss_kb": 32932,
+     "speedup": 1.9296209356150327,
+     "sys_median": 0.013979,
+     "user_median": 0.494218,
+     "wall_max": 0.26380427999993117,
+     "wall_median": 0.26292459499995857,
+     "wall_min": 0.26248736499996994
+    },
+    "4": {
+     "cpu_median": 0.6808179999999999,
+     "cpu_ratio": 1.3425635423178328,
+     "efficiency": 0.6946770330619559,
+     "output_matched": true,
+     "rss_kb": 33004,
+     "speedup": 2.7787081322478238,
+     "sys_median": 0.010652,
+     "user_median": 0.6707609999999999,
+     "wall_max": 0.18530053300014515,
+     "wall_median": 0.18258297700003823,
+     "wall_min": 0.1810407349998968
+    }
+   }
+  }
+ },
+ "ref": "main",
+ "runs": 5,
+ "schema": 1,
+ "selfcompile": {
+  "cpu_median": 3.4625999999999997,
+  "identical_to_stage2": true,
+  "instructions": {
+   "count": 32507332265
+  },
+  "orin_stats": {
+   "alloc_array": 6547718,
+   "alloc_string": 2667026,
+   "alloc_struct": 14661623,
+   "alloc_total": 23876367,
+   "array_grows": 3961652,
+   "counters": "all",
+   "cow_copies": 1161536,
+   "cow_inplace": 213402690,
+   "file_closes": 0,
+   "file_opens": 0,
+   "frees": 23876367,
+   "live_objs_at_exit": 0,
+   "peak_live_bytes": 221931565,
+   "peak_live_objs": 4056030,
+   "releases": 54002744,
+   "retains": 30126377,
+   "string_grows": 1017749,
+   "tasks_spawned": 8,
+   "transfer_copies": 12,
+   "transfer_moves": 4
+  },
+  "rss_kb": 437356,
+  "sys_median": 0.159102,
+  "user_median": 3.307404,
+  "wall_max": 1.965278388999991,
+  "wall_median": 1.9427688650000619,
+  "wall_min": 1.908488061000071
+ },
+ "tools": {
+  "cc": "cc (Ubuntu 15.2.0-16ubuntu1) 15.2.0",
+  "clang": "Ubuntu clang version 21.1.8 (6ubuntu1)",
+  "go": "go version go1.24.13 linux/amd64",
+  "java": "openjdk version \"21.0.13.1\" 2026-11-17 LTS",
+  "python": "3.14.4",
+  "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+  "valgrind": "valgrind-3.26.0"
+ }
+}
