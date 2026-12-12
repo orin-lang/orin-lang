@@ -14,66 +14,67 @@
 <text class="t2" x="58.0" y="70.0" font-size="11" text-anchor="end" font-weight="normal">33G</text>
 <text class="t2" x="24.0" y="161.0" font-size="11" text-anchor="middle" font-weight="normal" transform="rotate(-90 24.0 161.0)">instructions</text>
 <text class="t2" x="78.0" y="271.0" font-size="11" text-anchor="middle" font-weight="normal">10-18</text>
-<text class="t2" x="135.5" y="271.0" font-size="11" text-anchor="middle" font-weight="normal">10-29</text>
-<text class="t2" x="193.1" y="271.0" font-size="11" text-anchor="middle" font-weight="normal">11-09</text>
-<text class="t2" x="250.6" y="271.0" font-size="11" text-anchor="middle" font-weight="normal">11-21</text>
-<text class="t2" x="308.2" y="271.0" font-size="11" text-anchor="middle" font-weight="normal">12-03</text>
-<text class="t2" x="350.0" y="271.0" font-size="11" text-anchor="middle" font-weight="normal">12-11</text>
+<text class="t2" x="134.5" y="271.0" font-size="11" text-anchor="middle" font-weight="normal">10-29</text>
+<text class="t2" x="190.9" y="271.0" font-size="11" text-anchor="middle" font-weight="normal">11-09</text>
+<text class="t2" x="247.4" y="271.0" font-size="11" text-anchor="middle" font-weight="normal">11-21</text>
+<text class="t2" x="303.8" y="271.0" font-size="11" text-anchor="middle" font-weight="normal">12-03</text>
+<text class="t2" x="350.0" y="271.0" font-size="11" text-anchor="middle" font-weight="normal">12-12</text>
 <text class="t2" x="214.0" y="286.0" font-size="11" text-anchor="middle" font-weight="normal">run date (MM-DD)</text>
-<path class="s1" d="M78.0,232.4 L83.2,163.9 L88.5,164.3 L93.7,83.5 L98.9,82.3 L104.2,83.6 L109.4,84.5 L114.6,86.0 L119.8,82.7 L125.1,84.1 L130.3,82.3 L135.5,84.1 L140.8,83.9 L146.0,82.6 L151.2,84.2 L156.5,87.4 L161.7,82.2 L166.9,84.4 L172.2,83.4 L177.4,84.0 L182.6,82.6 L187.8,84.1 L193.1,84.0 L198.3,82.9 L203.5,82.8 L208.8,82.9 L214.0,83.4 L219.2,82.4 L224.5,82.6 L229.7,84.6 L234.9,221.5 L240.2,221.6 L245.4,221.7 L250.6,221.8 L255.8,221.6 L261.1,221.4 L266.3,221.5 L271.5,221.5 L276.8,221.5 L282.0,221.3 L287.2,221.6 L292.5,221.6 L297.7,221.5 L302.9,221.9 L308.2,221.7 L313.4,221.5 L318.6,222.0 L323.8,221.5 L329.1,222.0 L334.3,221.7 L339.5,221.4 L344.8,221.4 L350.0,221.7" style="fill:none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path class="s1" d="M78.0,232.4 L83.1,163.9 L88.3,164.3 L93.4,83.5 L98.5,82.3 L103.7,83.6 L108.8,84.5 L113.9,86.0 L119.1,82.7 L124.2,84.1 L129.3,82.3 L134.5,84.1 L139.6,83.9 L144.7,82.6 L149.8,84.2 L155.0,87.4 L160.1,82.2 L165.2,84.4 L170.4,83.4 L175.5,84.0 L180.6,82.6 L185.8,84.1 L190.9,84.0 L196.0,82.9 L201.2,82.8 L206.3,82.9 L211.4,83.4 L216.6,82.4 L221.7,82.6 L226.8,84.6 L232.0,221.5 L237.1,221.6 L242.2,221.7 L247.4,221.8 L252.5,221.6 L257.6,221.4 L262.8,221.5 L267.9,221.5 L273.0,221.5 L278.2,221.3 L283.3,221.6 L288.4,221.6 L293.5,221.5 L298.7,221.9 L303.8,221.7 L308.9,221.5 L314.1,222.0 L319.2,221.5 L324.3,222.0 L329.5,221.7 L334.6,221.4 L339.7,221.4 L344.9,221.7 L350.0,221.3" style="fill:none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 <circle class="s1 ring" cx="78.0" cy="232.4" r="4" stroke-width="2"><title>10-18: 32.474G</title></circle>
-<circle class="s1 ring" cx="83.2" cy="163.9" r="4" stroke-width="2"><title>10-19: 32.691G</title></circle>
-<circle class="s1 ring" cx="88.5" cy="164.3" r="4" stroke-width="2"><title>10-20: 32.69G</title></circle>
-<circle class="s1 ring" cx="93.7" cy="83.5" r="4" stroke-width="2"><title>10-21: 32.945G</title></circle>
-<circle class="s1 ring" cx="98.9" cy="82.3" r="4" stroke-width="2"><title>10-22: 32.948G</title></circle>
-<circle class="s1 ring" cx="104.2" cy="83.6" r="4" stroke-width="2"><title>10-23: 32.944G</title></circle>
-<circle class="s1 ring" cx="109.4" cy="84.5" r="4" stroke-width="2"><title>10-24: 32.942G</title></circle>
-<circle class="s1 ring" cx="114.6" cy="86.0" r="4" stroke-width="2"><title>10-25: 32.937G</title></circle>
-<circle class="s1 ring" cx="119.8" cy="82.7" r="4" stroke-width="2"><title>10-26: 32.947G</title></circle>
-<circle class="s1 ring" cx="125.1" cy="84.1" r="4" stroke-width="2"><title>10-27: 32.943G</title></circle>
-<circle class="s1 ring" cx="130.3" cy="82.3" r="4" stroke-width="2"><title>10-28: 32.948G</title></circle>
-<circle class="s1 ring" cx="135.5" cy="84.1" r="4" stroke-width="2"><title>10-29: 32.943G</title></circle>
-<circle class="s1 ring" cx="140.8" cy="83.9" r="4" stroke-width="2"><title>10-30: 32.944G</title></circle>
-<circle class="s1 ring" cx="146.0" cy="82.6" r="4" stroke-width="2"><title>10-31: 32.947G</title></circle>
-<circle class="s1 ring" cx="151.2" cy="84.2" r="4" stroke-width="2"><title>11-01: 32.943G</title></circle>
-<circle class="s1 ring" cx="156.5" cy="87.4" r="4" stroke-width="2"><title>11-02: 32.932G</title></circle>
-<circle class="s1 ring" cx="161.7" cy="82.2" r="4" stroke-width="2"><title>11-03: 32.949G</title></circle>
-<circle class="s1 ring" cx="166.9" cy="84.4" r="4" stroke-width="2"><title>11-04: 32.942G</title></circle>
-<circle class="s1 ring" cx="172.2" cy="83.4" r="4" stroke-width="2"><title>11-05: 32.945G</title></circle>
-<circle class="s1 ring" cx="177.4" cy="84.0" r="4" stroke-width="2"><title>11-06: 32.943G</title></circle>
-<circle class="s1 ring" cx="182.6" cy="82.6" r="4" stroke-width="2"><title>11-07: 32.948G</title></circle>
-<circle class="s1 ring" cx="187.8" cy="84.1" r="4" stroke-width="2"><title>11-08: 32.943G</title></circle>
-<circle class="s1 ring" cx="193.1" cy="84.0" r="4" stroke-width="2"><title>11-09: 32.943G</title></circle>
-<circle class="s1 ring" cx="198.3" cy="82.9" r="4" stroke-width="2"><title>11-10: 32.946G</title></circle>
-<circle class="s1 ring" cx="203.5" cy="82.8" r="4" stroke-width="2"><title>11-11: 32.947G</title></circle>
-<circle class="s1 ring" cx="208.8" cy="82.9" r="4" stroke-width="2"><title>11-12: 32.947G</title></circle>
-<circle class="s1 ring" cx="214.0" cy="83.4" r="4" stroke-width="2"><title>11-13: 32.945G</title></circle>
-<circle class="s1 ring" cx="219.2" cy="82.4" r="4" stroke-width="2"><title>11-14: 32.948G</title></circle>
-<circle class="s1 ring" cx="224.5" cy="82.6" r="4" stroke-width="2"><title>11-15: 32.948G</title></circle>
-<circle class="s1 ring" cx="229.7" cy="84.6" r="4" stroke-width="2"><title>11-16: 32.941G</title></circle>
-<circle class="s1 ring" cx="234.9" cy="221.5" r="4" stroke-width="2"><title>11-17: 32.509G</title></circle>
-<circle class="s1 ring" cx="240.2" cy="221.6" r="4" stroke-width="2"><title>11-18: 32.509G</title></circle>
-<circle class="s1 ring" cx="245.4" cy="221.7" r="4" stroke-width="2"><title>11-20: 32.508G</title></circle>
-<circle class="s1 ring" cx="250.6" cy="221.8" r="4" stroke-width="2"><title>11-21: 32.508G</title></circle>
-<circle class="s1 ring" cx="255.8" cy="221.6" r="4" stroke-width="2"><title>11-22: 32.509G</title></circle>
-<circle class="s1 ring" cx="261.1" cy="221.4" r="4" stroke-width="2"><title>11-23: 32.509G</title></circle>
-<circle class="s1 ring" cx="266.3" cy="221.5" r="4" stroke-width="2"><title>11-24: 32.509G</title></circle>
-<circle class="s1 ring" cx="271.5" cy="221.5" r="4" stroke-width="2"><title>11-25: 32.509G</title></circle>
-<circle class="s1 ring" cx="276.8" cy="221.5" r="4" stroke-width="2"><title>11-26: 32.509G</title></circle>
-<circle class="s1 ring" cx="282.0" cy="221.3" r="4" stroke-width="2"><title>11-27: 32.51G</title></circle>
-<circle class="s1 ring" cx="287.2" cy="221.6" r="4" stroke-width="2"><title>11-28: 32.509G</title></circle>
-<circle class="s1 ring" cx="292.5" cy="221.6" r="4" stroke-width="2"><title>11-29: 32.509G</title></circle>
-<circle class="s1 ring" cx="297.7" cy="221.5" r="4" stroke-width="2"><title>11-30: 32.509G</title></circle>
-<circle class="s1 ring" cx="302.9" cy="221.9" r="4" stroke-width="2"><title>12-01: 32.508G</title></circle>
-<circle class="s1 ring" cx="308.2" cy="221.7" r="4" stroke-width="2"><title>12-03: 32.508G</title></circle>
-<circle class="s1 ring" cx="313.4" cy="221.5" r="4" stroke-width="2"><title>12-04: 32.509G</title></circle>
-<circle class="s1 ring" cx="318.6" cy="222.0" r="4" stroke-width="2"><title>12-05: 32.507G</title></circle>
-<circle class="s1 ring" cx="323.8" cy="221.5" r="4" stroke-width="2"><title>12-06: 32.509G</title></circle>
-<circle class="s1 ring" cx="329.1" cy="222.0" r="4" stroke-width="2"><title>12-07: 32.507G</title></circle>
-<circle class="s1 ring" cx="334.3" cy="221.7" r="4" stroke-width="2"><title>12-08: 32.508G</title></circle>
-<circle class="s1 ring" cx="339.5" cy="221.4" r="4" stroke-width="2"><title>12-09: 32.509G</title></circle>
-<circle class="s1 ring" cx="344.8" cy="221.4" r="4" stroke-width="2"><title>12-10: 32.509G</title></circle>
-<circle class="s1 ring" cx="350.0" cy="221.7" r="4" stroke-width="2"><title>12-11: 32.508G</title></circle>
+<circle class="s1 ring" cx="83.1" cy="163.9" r="4" stroke-width="2"><title>10-19: 32.691G</title></circle>
+<circle class="s1 ring" cx="88.3" cy="164.3" r="4" stroke-width="2"><title>10-20: 32.69G</title></circle>
+<circle class="s1 ring" cx="93.4" cy="83.5" r="4" stroke-width="2"><title>10-21: 32.945G</title></circle>
+<circle class="s1 ring" cx="98.5" cy="82.3" r="4" stroke-width="2"><title>10-22: 32.948G</title></circle>
+<circle class="s1 ring" cx="103.7" cy="83.6" r="4" stroke-width="2"><title>10-23: 32.944G</title></circle>
+<circle class="s1 ring" cx="108.8" cy="84.5" r="4" stroke-width="2"><title>10-24: 32.942G</title></circle>
+<circle class="s1 ring" cx="113.9" cy="86.0" r="4" stroke-width="2"><title>10-25: 32.937G</title></circle>
+<circle class="s1 ring" cx="119.1" cy="82.7" r="4" stroke-width="2"><title>10-26: 32.947G</title></circle>
+<circle class="s1 ring" cx="124.2" cy="84.1" r="4" stroke-width="2"><title>10-27: 32.943G</title></circle>
+<circle class="s1 ring" cx="129.3" cy="82.3" r="4" stroke-width="2"><title>10-28: 32.948G</title></circle>
+<circle class="s1 ring" cx="134.5" cy="84.1" r="4" stroke-width="2"><title>10-29: 32.943G</title></circle>
+<circle class="s1 ring" cx="139.6" cy="83.9" r="4" stroke-width="2"><title>10-30: 32.944G</title></circle>
+<circle class="s1 ring" cx="144.7" cy="82.6" r="4" stroke-width="2"><title>10-31: 32.947G</title></circle>
+<circle class="s1 ring" cx="149.8" cy="84.2" r="4" stroke-width="2"><title>11-01: 32.943G</title></circle>
+<circle class="s1 ring" cx="155.0" cy="87.4" r="4" stroke-width="2"><title>11-02: 32.932G</title></circle>
+<circle class="s1 ring" cx="160.1" cy="82.2" r="4" stroke-width="2"><title>11-03: 32.949G</title></circle>
+<circle class="s1 ring" cx="165.2" cy="84.4" r="4" stroke-width="2"><title>11-04: 32.942G</title></circle>
+<circle class="s1 ring" cx="170.4" cy="83.4" r="4" stroke-width="2"><title>11-05: 32.945G</title></circle>
+<circle class="s1 ring" cx="175.5" cy="84.0" r="4" stroke-width="2"><title>11-06: 32.943G</title></circle>
+<circle class="s1 ring" cx="180.6" cy="82.6" r="4" stroke-width="2"><title>11-07: 32.948G</title></circle>
+<circle class="s1 ring" cx="185.8" cy="84.1" r="4" stroke-width="2"><title>11-08: 32.943G</title></circle>
+<circle class="s1 ring" cx="190.9" cy="84.0" r="4" stroke-width="2"><title>11-09: 32.943G</title></circle>
+<circle class="s1 ring" cx="196.0" cy="82.9" r="4" stroke-width="2"><title>11-10: 32.946G</title></circle>
+<circle class="s1 ring" cx="201.2" cy="82.8" r="4" stroke-width="2"><title>11-11: 32.947G</title></circle>
+<circle class="s1 ring" cx="206.3" cy="82.9" r="4" stroke-width="2"><title>11-12: 32.947G</title></circle>
+<circle class="s1 ring" cx="211.4" cy="83.4" r="4" stroke-width="2"><title>11-13: 32.945G</title></circle>
+<circle class="s1 ring" cx="216.6" cy="82.4" r="4" stroke-width="2"><title>11-14: 32.948G</title></circle>
+<circle class="s1 ring" cx="221.7" cy="82.6" r="4" stroke-width="2"><title>11-15: 32.948G</title></circle>
+<circle class="s1 ring" cx="226.8" cy="84.6" r="4" stroke-width="2"><title>11-16: 32.941G</title></circle>
+<circle class="s1 ring" cx="232.0" cy="221.5" r="4" stroke-width="2"><title>11-17: 32.509G</title></circle>
+<circle class="s1 ring" cx="237.1" cy="221.6" r="4" stroke-width="2"><title>11-18: 32.509G</title></circle>
+<circle class="s1 ring" cx="242.2" cy="221.7" r="4" stroke-width="2"><title>11-20: 32.508G</title></circle>
+<circle class="s1 ring" cx="247.4" cy="221.8" r="4" stroke-width="2"><title>11-21: 32.508G</title></circle>
+<circle class="s1 ring" cx="252.5" cy="221.6" r="4" stroke-width="2"><title>11-22: 32.509G</title></circle>
+<circle class="s1 ring" cx="257.6" cy="221.4" r="4" stroke-width="2"><title>11-23: 32.509G</title></circle>
+<circle class="s1 ring" cx="262.8" cy="221.5" r="4" stroke-width="2"><title>11-24: 32.509G</title></circle>
+<circle class="s1 ring" cx="267.9" cy="221.5" r="4" stroke-width="2"><title>11-25: 32.509G</title></circle>
+<circle class="s1 ring" cx="273.0" cy="221.5" r="4" stroke-width="2"><title>11-26: 32.509G</title></circle>
+<circle class="s1 ring" cx="278.2" cy="221.3" r="4" stroke-width="2"><title>11-27: 32.51G</title></circle>
+<circle class="s1 ring" cx="283.3" cy="221.6" r="4" stroke-width="2"><title>11-28: 32.509G</title></circle>
+<circle class="s1 ring" cx="288.4" cy="221.6" r="4" stroke-width="2"><title>11-29: 32.509G</title></circle>
+<circle class="s1 ring" cx="293.5" cy="221.5" r="4" stroke-width="2"><title>11-30: 32.509G</title></circle>
+<circle class="s1 ring" cx="298.7" cy="221.9" r="4" stroke-width="2"><title>12-01: 32.508G</title></circle>
+<circle class="s1 ring" cx="303.8" cy="221.7" r="4" stroke-width="2"><title>12-03: 32.508G</title></circle>
+<circle class="s1 ring" cx="308.9" cy="221.5" r="4" stroke-width="2"><title>12-04: 32.509G</title></circle>
+<circle class="s1 ring" cx="314.1" cy="222.0" r="4" stroke-width="2"><title>12-05: 32.507G</title></circle>
+<circle class="s1 ring" cx="319.2" cy="221.5" r="4" stroke-width="2"><title>12-06: 32.509G</title></circle>
+<circle class="s1 ring" cx="324.3" cy="222.0" r="4" stroke-width="2"><title>12-07: 32.507G</title></circle>
+<circle class="s1 ring" cx="329.5" cy="221.7" r="4" stroke-width="2"><title>12-08: 32.508G</title></circle>
+<circle class="s1 ring" cx="334.6" cy="221.4" r="4" stroke-width="2"><title>12-09: 32.509G</title></circle>
+<circle class="s1 ring" cx="339.7" cy="221.4" r="4" stroke-width="2"><title>12-10: 32.509G</title></circle>
+<circle class="s1 ring" cx="344.9" cy="221.7" r="4" stroke-width="2"><title>12-11: 32.508G</title></circle>
+<circle class="s1 ring" cx="350.0" cy="221.3" r="4" stroke-width="2"><title>12-12: 32.509G</title></circle>
 <text class="t" x="388.0" y="53.0" font-size="13" text-anchor="start" font-weight="600">Wall time, median (noisy)</text>
 <line class="grid" x1="440.0" y1="256.0" x2="740.0" y2="256.0" stroke-width="1"/>
 <text class="t2" x="434.0" y="260.0" font-size="11" text-anchor="end" font-weight="normal">0</text>
@@ -87,64 +88,65 @@
 <text class="t2" x="434.0" y="70.0" font-size="11" text-anchor="end" font-weight="normal">4</text>
 <text class="t2" x="400.0" y="161.0" font-size="11" text-anchor="middle" font-weight="normal" transform="rotate(-90 400.0 161.0)">seconds</text>
 <text class="t2" x="454.0" y="271.0" font-size="11" text-anchor="middle" font-weight="normal">10-18</text>
-<text class="t2" x="511.5" y="271.0" font-size="11" text-anchor="middle" font-weight="normal">10-29</text>
-<text class="t2" x="569.1" y="271.0" font-size="11" text-anchor="middle" font-weight="normal">11-09</text>
-<text class="t2" x="626.6" y="271.0" font-size="11" text-anchor="middle" font-weight="normal">11-21</text>
-<text class="t2" x="684.2" y="271.0" font-size="11" text-anchor="middle" font-weight="normal">12-03</text>
-<text class="t2" x="726.0" y="271.0" font-size="11" text-anchor="middle" font-weight="normal">12-11</text>
+<text class="t2" x="510.5" y="271.0" font-size="11" text-anchor="middle" font-weight="normal">10-29</text>
+<text class="t2" x="566.9" y="271.0" font-size="11" text-anchor="middle" font-weight="normal">11-09</text>
+<text class="t2" x="623.4" y="271.0" font-size="11" text-anchor="middle" font-weight="normal">11-21</text>
+<text class="t2" x="679.8" y="271.0" font-size="11" text-anchor="middle" font-weight="normal">12-03</text>
+<text class="t2" x="726.0" y="271.0" font-size="11" text-anchor="middle" font-weight="normal">12-12</text>
 <text class="t2" x="590.0" y="286.0" font-size="11" text-anchor="middle" font-weight="normal">run date (MM-DD)</text>
-<path class="s1" d="M454.0,130.0 L459.2,137.7 L464.5,107.1 L469.7,109.9 L474.9,123.7 L480.2,112.6 L485.4,121.1 L490.6,135.6 L495.8,114.7 L501.1,127.3 L506.3,122.4 L511.5,101.6 L516.8,138.8 L522.0,149.7 L527.2,121.0 L532.5,146.4 L537.7,112.9 L542.9,101.1 L548.2,148.0 L553.4,122.1 L558.6,115.3 L563.8,120.6 L569.1,106.1 L574.3,135.9 L579.5,107.2 L584.8,149.3 L590.0,115.3 L595.2,150.3 L600.5,149.1 L605.7,116.6 L610.9,146.0 L616.2,129.8 L621.4,147.1 L626.6,121.6 L631.8,150.7 L637.1,146.7 L642.3,116.9 L647.5,122.7 L652.8,118.1 L658.0,133.7 L663.2,124.2 L668.5,126.3 L673.7,106.1 L678.9,129.9 L684.2,116.6 L689.4,117.9 L694.6,144.8 L699.8,140.4 L705.1,163.7 L710.3,133.2 L715.5,137.1 L720.8,127.4 L726.0,159.5" style="fill:none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path class="s1" d="M454.0,130.0 L459.1,137.7 L464.3,107.1 L469.4,109.9 L474.5,123.7 L479.7,112.6 L484.8,121.1 L489.9,135.6 L495.1,114.7 L500.2,127.3 L505.3,122.4 L510.5,101.6 L515.6,138.8 L520.7,149.7 L525.8,121.0 L531.0,146.4 L536.1,112.9 L541.2,101.1 L546.4,148.0 L551.5,122.1 L556.6,115.3 L561.8,120.6 L566.9,106.1 L572.0,135.9 L577.2,107.2 L582.3,149.3 L587.4,115.3 L592.6,150.3 L597.7,149.1 L602.8,116.6 L608.0,146.0 L613.1,129.8 L618.2,147.1 L623.4,121.6 L628.5,150.7 L633.6,146.7 L638.8,116.9 L643.9,122.7 L649.0,118.1 L654.2,133.7 L659.3,124.2 L664.4,126.3 L669.5,106.1 L674.7,129.9 L679.8,116.6 L684.9,117.9 L690.1,144.8 L695.2,140.4 L700.3,163.7 L705.5,133.2 L710.6,137.1 L715.7,127.4 L720.9,159.5 L726.0,119.6" style="fill:none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 <circle class="s1 ring" cx="454.0" cy="130.0" r="4" stroke-width="2"><title>10-18: 2.653</title></circle>
-<circle class="s1 ring" cx="459.2" cy="137.7" r="4" stroke-width="2"><title>10-19: 2.491</title></circle>
-<circle class="s1 ring" cx="464.5" cy="107.1" r="4" stroke-width="2"><title>10-20: 3.135</title></circle>
-<circle class="s1 ring" cx="469.7" cy="109.9" r="4" stroke-width="2"><title>10-21: 3.076</title></circle>
-<circle class="s1 ring" cx="474.9" cy="123.7" r="4" stroke-width="2"><title>10-22: 2.785</title></circle>
-<circle class="s1 ring" cx="480.2" cy="112.6" r="4" stroke-width="2"><title>10-23: 3.02</title></circle>
-<circle class="s1 ring" cx="485.4" cy="121.1" r="4" stroke-width="2"><title>10-24: 2.841</title></circle>
-<circle class="s1 ring" cx="490.6" cy="135.6" r="4" stroke-width="2"><title>10-25: 2.535</title></circle>
-<circle class="s1 ring" cx="495.8" cy="114.7" r="4" stroke-width="2"><title>10-26: 2.974</title></circle>
-<circle class="s1 ring" cx="501.1" cy="127.3" r="4" stroke-width="2"><title>10-27: 2.709</title></circle>
-<circle class="s1 ring" cx="506.3" cy="122.4" r="4" stroke-width="2"><title>10-28: 2.813</title></circle>
-<circle class="s1 ring" cx="511.5" cy="101.6" r="4" stroke-width="2"><title>10-29: 3.25</title></circle>
-<circle class="s1 ring" cx="516.8" cy="138.8" r="4" stroke-width="2"><title>10-30: 2.468</title></circle>
-<circle class="s1 ring" cx="522.0" cy="149.7" r="4" stroke-width="2"><title>10-31: 2.238</title></circle>
-<circle class="s1 ring" cx="527.2" cy="121.0" r="4" stroke-width="2"><title>11-01: 2.842</title></circle>
-<circle class="s1 ring" cx="532.5" cy="146.4" r="4" stroke-width="2"><title>11-02: 2.307</title></circle>
-<circle class="s1 ring" cx="537.7" cy="112.9" r="4" stroke-width="2"><title>11-03: 3.012</title></circle>
-<circle class="s1 ring" cx="542.9" cy="101.1" r="4" stroke-width="2"><title>11-04: 3.262</title></circle>
-<circle class="s1 ring" cx="548.2" cy="148.0" r="4" stroke-width="2"><title>11-05: 2.273</title></circle>
-<circle class="s1 ring" cx="553.4" cy="122.1" r="4" stroke-width="2"><title>11-06: 2.818</title></circle>
-<circle class="s1 ring" cx="558.6" cy="115.3" r="4" stroke-width="2"><title>11-07: 2.963</title></circle>
-<circle class="s1 ring" cx="563.8" cy="120.6" r="4" stroke-width="2"><title>11-08: 2.851</title></circle>
-<circle class="s1 ring" cx="569.1" cy="106.1" r="4" stroke-width="2"><title>11-09: 3.155</title></circle>
-<circle class="s1 ring" cx="574.3" cy="135.9" r="4" stroke-width="2"><title>11-10: 2.528</title></circle>
-<circle class="s1 ring" cx="579.5" cy="107.2" r="4" stroke-width="2"><title>11-11: 3.132</title></circle>
-<circle class="s1 ring" cx="584.8" cy="149.3" r="4" stroke-width="2"><title>11-12: 2.245</title></circle>
-<circle class="s1 ring" cx="590.0" cy="115.3" r="4" stroke-width="2"><title>11-13: 2.962</title></circle>
-<circle class="s1 ring" cx="595.2" cy="150.3" r="4" stroke-width="2"><title>11-14: 2.224</title></circle>
-<circle class="s1 ring" cx="600.5" cy="149.1" r="4" stroke-width="2"><title>11-15: 2.25</title></circle>
-<circle class="s1 ring" cx="605.7" cy="116.6" r="4" stroke-width="2"><title>11-16: 2.935</title></circle>
-<circle class="s1 ring" cx="610.9" cy="146.0" r="4" stroke-width="2"><title>11-17: 2.317</title></circle>
-<circle class="s1 ring" cx="616.2" cy="129.8" r="4" stroke-width="2"><title>11-18: 2.657</title></circle>
-<circle class="s1 ring" cx="621.4" cy="147.1" r="4" stroke-width="2"><title>11-20: 2.292</title></circle>
-<circle class="s1 ring" cx="626.6" cy="121.6" r="4" stroke-width="2"><title>11-21: 2.83</title></circle>
-<circle class="s1 ring" cx="631.8" cy="150.7" r="4" stroke-width="2"><title>11-22: 2.218</title></circle>
-<circle class="s1 ring" cx="637.1" cy="146.7" r="4" stroke-width="2"><title>11-23: 2.302</title></circle>
-<circle class="s1 ring" cx="642.3" cy="116.9" r="4" stroke-width="2"><title>11-24: 2.929</title></circle>
-<circle class="s1 ring" cx="647.5" cy="122.7" r="4" stroke-width="2"><title>11-25: 2.807</title></circle>
-<circle class="s1 ring" cx="652.8" cy="118.1" r="4" stroke-width="2"><title>11-26: 2.902</title></circle>
-<circle class="s1 ring" cx="658.0" cy="133.7" r="4" stroke-width="2"><title>11-27: 2.575</title></circle>
-<circle class="s1 ring" cx="663.2" cy="124.2" r="4" stroke-width="2"><title>11-28: 2.776</title></circle>
-<circle class="s1 ring" cx="668.5" cy="126.3" r="4" stroke-width="2"><title>11-29: 2.731</title></circle>
-<circle class="s1 ring" cx="673.7" cy="106.1" r="4" stroke-width="2"><title>11-30: 3.156</title></circle>
-<circle class="s1 ring" cx="678.9" cy="129.9" r="4" stroke-width="2"><title>12-01: 2.655</title></circle>
-<circle class="s1 ring" cx="684.2" cy="116.6" r="4" stroke-width="2"><title>12-03: 2.934</title></circle>
-<circle class="s1 ring" cx="689.4" cy="117.9" r="4" stroke-width="2"><title>12-04: 2.907</title></circle>
-<circle class="s1 ring" cx="694.6" cy="144.8" r="4" stroke-width="2"><title>12-05: 2.34</title></circle>
-<circle class="s1 ring" cx="699.8" cy="140.4" r="4" stroke-width="2"><title>12-06: 2.433</title></circle>
-<circle class="s1 ring" cx="705.1" cy="163.7" r="4" stroke-width="2"><title>12-07: 1.943</title></circle>
-<circle class="s1 ring" cx="710.3" cy="133.2" r="4" stroke-width="2"><title>12-08: 2.586</title></circle>
-<circle class="s1 ring" cx="715.5" cy="137.1" r="4" stroke-width="2"><title>12-09: 2.503</title></circle>
-<circle class="s1 ring" cx="720.8" cy="127.4" r="4" stroke-width="2"><title>12-10: 2.708</title></circle>
-<circle class="s1 ring" cx="726.0" cy="159.5" r="4" stroke-width="2"><title>12-11: 2.033</title></circle>
+<circle class="s1 ring" cx="459.1" cy="137.7" r="4" stroke-width="2"><title>10-19: 2.491</title></circle>
+<circle class="s1 ring" cx="464.3" cy="107.1" r="4" stroke-width="2"><title>10-20: 3.135</title></circle>
+<circle class="s1 ring" cx="469.4" cy="109.9" r="4" stroke-width="2"><title>10-21: 3.076</title></circle>
+<circle class="s1 ring" cx="474.5" cy="123.7" r="4" stroke-width="2"><title>10-22: 2.785</title></circle>
+<circle class="s1 ring" cx="479.7" cy="112.6" r="4" stroke-width="2"><title>10-23: 3.02</title></circle>
+<circle class="s1 ring" cx="484.8" cy="121.1" r="4" stroke-width="2"><title>10-24: 2.841</title></circle>
+<circle class="s1 ring" cx="489.9" cy="135.6" r="4" stroke-width="2"><title>10-25: 2.535</title></circle>
+<circle class="s1 ring" cx="495.1" cy="114.7" r="4" stroke-width="2"><title>10-26: 2.974</title></circle>
+<circle class="s1 ring" cx="500.2" cy="127.3" r="4" stroke-width="2"><title>10-27: 2.709</title></circle>
+<circle class="s1 ring" cx="505.3" cy="122.4" r="4" stroke-width="2"><title>10-28: 2.813</title></circle>
+<circle class="s1 ring" cx="510.5" cy="101.6" r="4" stroke-width="2"><title>10-29: 3.25</title></circle>
+<circle class="s1 ring" cx="515.6" cy="138.8" r="4" stroke-width="2"><title>10-30: 2.468</title></circle>
+<circle class="s1 ring" cx="520.7" cy="149.7" r="4" stroke-width="2"><title>10-31: 2.238</title></circle>
+<circle class="s1 ring" cx="525.8" cy="121.0" r="4" stroke-width="2"><title>11-01: 2.842</title></circle>
+<circle class="s1 ring" cx="531.0" cy="146.4" r="4" stroke-width="2"><title>11-02: 2.307</title></circle>
+<circle class="s1 ring" cx="536.1" cy="112.9" r="4" stroke-width="2"><title>11-03: 3.012</title></circle>
+<circle class="s1 ring" cx="541.2" cy="101.1" r="4" stroke-width="2"><title>11-04: 3.262</title></circle>
+<circle class="s1 ring" cx="546.4" cy="148.0" r="4" stroke-width="2"><title>11-05: 2.273</title></circle>
+<circle class="s1 ring" cx="551.5" cy="122.1" r="4" stroke-width="2"><title>11-06: 2.818</title></circle>
+<circle class="s1 ring" cx="556.6" cy="115.3" r="4" stroke-width="2"><title>11-07: 2.963</title></circle>
+<circle class="s1 ring" cx="561.8" cy="120.6" r="4" stroke-width="2"><title>11-08: 2.851</title></circle>
+<circle class="s1 ring" cx="566.9" cy="106.1" r="4" stroke-width="2"><title>11-09: 3.155</title></circle>
+<circle class="s1 ring" cx="572.0" cy="135.9" r="4" stroke-width="2"><title>11-10: 2.528</title></circle>
+<circle class="s1 ring" cx="577.2" cy="107.2" r="4" stroke-width="2"><title>11-11: 3.132</title></circle>
+<circle class="s1 ring" cx="582.3" cy="149.3" r="4" stroke-width="2"><title>11-12: 2.245</title></circle>
+<circle class="s1 ring" cx="587.4" cy="115.3" r="4" stroke-width="2"><title>11-13: 2.962</title></circle>
+<circle class="s1 ring" cx="592.6" cy="150.3" r="4" stroke-width="2"><title>11-14: 2.224</title></circle>
+<circle class="s1 ring" cx="597.7" cy="149.1" r="4" stroke-width="2"><title>11-15: 2.25</title></circle>
+<circle class="s1 ring" cx="602.8" cy="116.6" r="4" stroke-width="2"><title>11-16: 2.935</title></circle>
+<circle class="s1 ring" cx="608.0" cy="146.0" r="4" stroke-width="2"><title>11-17: 2.317</title></circle>
+<circle class="s1 ring" cx="613.1" cy="129.8" r="4" stroke-width="2"><title>11-18: 2.657</title></circle>
+<circle class="s1 ring" cx="618.2" cy="147.1" r="4" stroke-width="2"><title>11-20: 2.292</title></circle>
+<circle class="s1 ring" cx="623.4" cy="121.6" r="4" stroke-width="2"><title>11-21: 2.83</title></circle>
+<circle class="s1 ring" cx="628.5" cy="150.7" r="4" stroke-width="2"><title>11-22: 2.218</title></circle>
+<circle class="s1 ring" cx="633.6" cy="146.7" r="4" stroke-width="2"><title>11-23: 2.302</title></circle>
+<circle class="s1 ring" cx="638.8" cy="116.9" r="4" stroke-width="2"><title>11-24: 2.929</title></circle>
+<circle class="s1 ring" cx="643.9" cy="122.7" r="4" stroke-width="2"><title>11-25: 2.807</title></circle>
+<circle class="s1 ring" cx="649.0" cy="118.1" r="4" stroke-width="2"><title>11-26: 2.902</title></circle>
+<circle class="s1 ring" cx="654.2" cy="133.7" r="4" stroke-width="2"><title>11-27: 2.575</title></circle>
+<circle class="s1 ring" cx="659.3" cy="124.2" r="4" stroke-width="2"><title>11-28: 2.776</title></circle>
+<circle class="s1 ring" cx="664.4" cy="126.3" r="4" stroke-width="2"><title>11-29: 2.731</title></circle>
+<circle class="s1 ring" cx="669.5" cy="106.1" r="4" stroke-width="2"><title>11-30: 3.156</title></circle>
+<circle class="s1 ring" cx="674.7" cy="129.9" r="4" stroke-width="2"><title>12-01: 2.655</title></circle>
+<circle class="s1 ring" cx="679.8" cy="116.6" r="4" stroke-width="2"><title>12-03: 2.934</title></circle>
+<circle class="s1 ring" cx="684.9" cy="117.9" r="4" stroke-width="2"><title>12-04: 2.907</title></circle>
+<circle class="s1 ring" cx="690.1" cy="144.8" r="4" stroke-width="2"><title>12-05: 2.34</title></circle>
+<circle class="s1 ring" cx="695.2" cy="140.4" r="4" stroke-width="2"><title>12-06: 2.433</title></circle>
+<circle class="s1 ring" cx="700.3" cy="163.7" r="4" stroke-width="2"><title>12-07: 1.943</title></circle>
+<circle class="s1 ring" cx="705.5" cy="133.2" r="4" stroke-width="2"><title>12-08: 2.586</title></circle>
+<circle class="s1 ring" cx="710.6" cy="137.1" r="4" stroke-width="2"><title>12-09: 2.503</title></circle>
+<circle class="s1 ring" cx="715.7" cy="127.4" r="4" stroke-width="2"><title>12-10: 2.708</title></circle>
+<circle class="s1 ring" cx="720.9" cy="159.5" r="4" stroke-width="2"><title>12-11: 2.033</title></circle>
+<circle class="s1 ring" cx="726.0" cy="119.6" r="4" stroke-width="2"><title>12-12: 2.871</title></circle>
 </svg>
